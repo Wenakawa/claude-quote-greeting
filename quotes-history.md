@@ -254,3 +254,45 @@
 - Common sense is not so common. — Voltaire
 - Existence precedes essence. — Sartre
 - Not until we are lost do we begin to understand ourselves. — Thoreau
+
+## 2026-11-29 (v1.8.0)
+- Count each separate day as a separate life. — Seneca
+- Fire tests gold, suffering tests brave men. — Seneca
+- Time heals what reason cannot. — Seneca
+- Do every act of your life as though it were the very last act of your life. — Marcus Aurelius
+- Time is a sort of river of passing events, and strong is its current. — Marcus Aurelius
+- Dwell on the beauty of life. Watch the stars, and see yourself running with them. — Marcus Aurelius
+- If you would be a good reader, read; if a writer, write. — Epictetus
+- The educated differ from the uneducated as much as the living from the dead. — Aristotle
+- Opposition brings concord. Out of discord comes the fairest harmony. — Heraclitus
+- The wealth required by nature is limited and is easy to procure. — Epicurus
+- By convention sweet, by convention bitter; in reality, atoms and void. — Democritus
+- I am looking for a man. — Diogenes of Sinope
+- Nothing is so difficult that it cannot be found out by searching. — Terence
+- The mountains will be in labor, and a ridiculous mouse will be born. — Horace
+- Let your hook always be cast; in the pool where you least expect it, there will be a fish. — Ovid
+- They can because they think they can. — Virgil
+- Who will guard the guards themselves? — Juvenal
+- He who does not trust enough will not be trusted. — Lao Tzu
+- Being and non-being create each other. — Lao Tzu
+- At fifteen I set my heart upon learning. — Confucius
+- Virtue is not left to stand alone. He who practices it will have neighbors. — Confucius
+- Speak the truth; do not yield to anger; give, if asked, even a little. — The Buddha
+- As a bee gathers nectar without harming the flower, so the sage moves through the village. — The Buddha
+- When in a hurry, take the long way around. — Japanese proverb
+- Unless you enter the tiger's den, you cannot take the cubs. — Japanese proverb
+- Sitting quietly, doing nothing, spring comes, and the grass grows by itself. — Zen saying
+- Better is one's own duty, though imperfectly performed, than the duty of another well performed. — Bhagavad Gita
+- The higher we soar, the smaller we appear to those who cannot fly. — Nietzsche
+- The last thing one discovers in composing a work is what to put first. — Pascal
+- When I play with my cat, who knows if I am not a pastime to her more than she is to me? — Montaigne
+- Doubt is not a pleasant condition, but certainty is absurd. — Voltaire
+- Divide each difficulty into as many parts as is feasible and necessary to resolve it. — Descartes
+- Act only according to that maxim whereby you can at the same time will that it should become a universal law. — Kant
+- Wealth is like sea-water; the more we drink, the thirstier we become. — Schopenhauer
+- What experience and history teach is this — that peoples and governments never have learned anything from history. — Hegel
+- I went to the woods because I wished to live deliberately. — Thoreau
+- A foolish consistency is the hobgoblin of little minds. — Emerson
+- There is no fate that cannot be surmounted by scorn. — Camus
+- Some books are to be tasted, others to be swallowed, and some few to be chewed and digested. — Francis Bacon
+- The limits of my language mean the limits of my world. — Wittgenstein
