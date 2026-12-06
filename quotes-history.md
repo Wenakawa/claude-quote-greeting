@@ -296,3 +296,45 @@
 - There is no fate that cannot be surmounted by scorn. — Camus
 - Some books are to be tasted, others to be swallowed, and some few to be chewed and digested. — Francis Bacon
 - The limits of my language mean the limits of my world. — Wittgenstein
+
+## 2026-12-07 (v1.9.0)
+- The mind that is anxious about future events is miserable. — Seneca
+- No one is laughable who laughs at himself. — Seneca
+- The art of living is more like wrestling than dancing. — Marcus Aurelius
+- Be like the promontory against which the waves continually break. — Marcus Aurelius
+- Soon you will have forgotten all things; soon all things will have forgotten you. — Marcus Aurelius
+- It is impossible for a man to learn what he thinks he already knows. — Epictetus
+- Make the best use of what is in your power, and take the rest as it happens. — Epictetus
+- At the touch of love everyone becomes a poet. — Plato
+- Pleasure in the job puts perfection in the work. — Aristotle
+- If you do not expect the unexpected, you will not find it. — Heraclitus
+- The higher we are placed, the more humbly we should walk. — Cicero
+- Practice is the best of all instructors. — Publilius Syrus
+- It is a bad plan that admits of no modification. — Publilius Syrus
+- Be patient and tough; some day this pain will be useful to you. — Ovid
+- Never despair. — Horace
+- Love conquers all. — Virgil
+- Know when to stop, and you will meet no danger. — Lao Tzu
+- Yield and overcome; bend and be straight. — Lao Tzu
+- Once Zhuang Zhou dreamt he was a butterfly. — Zhuangzi
+- Only when the year grows cold do we see that the pine and cypress are the last to fade. — Confucius
+- I will not be afflicted at men's not knowing me; I will be afflicted that I do not know men. — Confucius
+- One who fully realizes one's heart knows one's nature. — Mencius
+- A fool who knows his foolishness is wise at least to that extent. — The Buddha
+- Easily seen is the fault of others, but one's own is difficult to see. — The Buddha
+- It is good to tame the mind, which is difficult to hold in and flighty. — The Buddha
+- To study the self is to forget the self. — Dōgen
+- The Way is in training. — Miyamoto Musashi
+- Continuance is power. — Japanese proverb
+- The mouth is the gate of misfortune. — Japanese proverb
+- When walking, just walk. When eating, just eat. — Zen saying
+- For one who is born, death is certain; for one who dies, birth is certain. — Bhagavad Gita
+- The snake which cannot cast its skin has to die. — Nietzsche
+- A man can be himself only so long as he is alone. — Schopenhauer
+- Thus we never live, but we hope to live. — Pascal
+- On the highest throne in the world, we still sit only on our own bottom. — Montaigne
+- What a man thinks of himself, that it is which determines, or rather indicates, his fate. — Thoreau
+- Nothing can bring you peace but yourself. — Emerson
+- Autumn is a second spring when every leaf is a flower. — Camus
+- Hope is a good breakfast, but it is a bad supper. — Francis Bacon
+- Lost time is never found again. — Benjamin Franklin
