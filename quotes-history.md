@@ -338,3 +338,45 @@
 - Autumn is a second spring when every leaf is a flower. — Camus
 - Hope is a good breakfast, but it is a bad supper. — Francis Bacon
 - Lost time is never found again. — Benjamin Franklin
+
+## 2026-12-14 (v1.10.0)
+- Nothing is ours, except time. — Seneca
+- Cease to hope, and you will cease to fear. — Seneca
+- The greatest obstacle to living is expectancy, which hangs upon tomorrow and loses today. — Seneca
+- Take away your opinion, and there is taken away the complaint, "I have been harmed." — Marcus Aurelius
+- Nowhere can man find a quieter or more untroubled retreat than in his own soul. — Marcus Aurelius
+- Some things are in our control and others not. — Epictetus
+- Never say of anything, "I have lost it"; but, "I have returned it." — Epictetus
+- Love is the desire and pursuit of the whole. — Plato
+- For the things we have to learn before we can do them, we learn by doing them. — Aristotle
+- Thinking is common to all. — Heraclitus
+- Time is a child playing a board game; the kingship is the child's. — Heraclitus
+- It is not so much our friends' help that helps us, as the confidence of their help. — Epicurus
+- The foundation of every state is the education of its youth. — Diogenes of Sinope
+- What is difficult? To know oneself. What is easy? To advise another. — Thales
+- Habit is a second nature. — Cicero
+- Many receive advice, few profit by it. — Publilius Syrus
+- They change their sky, not their soul, who rush across the sea. — Horace
+- Let him who desires peace prepare for war. — Vegetius
+- Man is a wolf to man. — Plautus
+- To err is human. — Latin proverb
+- Because he does not contend, no one in the world can contend with him. — Lao Tzu
+- He who stands on tiptoe does not stand firm. — Lao Tzu
+- Life has a limit, but knowledge has none. — Zhuangzi
+- What the superior man seeks is in himself; what the mean man seeks is in others. — Confucius
+- Let your plans be dark and impenetrable as night, and when you move, fall like a thunderbolt. — Sun Tzu
+- Teachers open the door, but you must enter by yourself. — Chinese proverb
+- Heedfulness is the path to the deathless; heedlessness is the path to death. — The Buddha
+- Conquer anger by love, evil by good; conquer the miser with liberality, and the liar with truth. — The Buddha
+- The thief left it behind: the moon at my window. — Ryōkan
+- The old pond; a frog jumps in — the sound of the water. — Bashō
+- Dumplings rather than flowers. — Japanese proverb
+- Time flies like an arrow. — Japanese proverb
+- Every day is a good day. — Yunmen
+- Lead me from the unreal to the real. — Brihadaranyaka Upanishad
+- In individuals, insanity is rare; but in groups, parties, nations and epochs, it is the rule. — Nietzsche
+- Attention is the rarest and purest form of generosity. — Simone Weil
+- Not being able to govern events, I govern myself. — Montaigne
+- In the beginning was the deed. — Goethe
+- Beauty in things exists in the mind which contemplates them. — David Hume
+- The life of man, solitary, poor, nasty, brutish, and short. — Thomas Hobbes
