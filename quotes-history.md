@@ -380,3 +380,45 @@
 - In the beginning was the deed. — Goethe
 - Beauty in things exists in the mind which contemplates them. — David Hume
 - The life of man, solitary, poor, nasty, brutish, and short. — Thomas Hobbes
+
+## 2026-12-21 (v1.11.0)
+- Even after a bad harvest there must be sowing. — Seneca
+- There is no knowledge so hard to acquire as the knowledge of how to live this life well. — Montaigne
+- Short is the little which remains to thee of life. Live as on a mountain. — Marcus Aurelius
+- Do not act as if thou wert going to live ten thousand years. — Marcus Aurelius
+- Know, first, who you are, and then adorn yourself accordingly. — Epictetus
+- It is not death or pain that is to be dreaded, but the fear of pain or death. — Epictetus
+- Time is the moving image of eternity. — Plato
+- We all have strength enough to endure the misfortunes of others. — La Rochefoucauld
+- Wit is educated insolence. — Aristotle
+- Misfortune shows those who are not really friends. — Aristotle
+- Thou art that. — Chandogya Upanishad
+- We should look for someone to eat and drink with before looking for something to eat and drink. — Epicurus
+- Fortune comes in by a merry gate. — Japanese proverb
+- Observe your enemies, for they first find out your faults. — Antisthenes
+- Custom, then, is the great guide of human life. — David Hume
+- Learn to obey before you command. — Solon
+- Wisdom is the supreme part of happiness. — Sophocles
+- Slow but steady wins the race. — Aesop
+- Thoughts without content are empty, intuitions without concepts are blind. — Kant
+- A rolling stone gathers no moss. — Publilius Syrus
+- Pale Death knocks with impartial foot at the cottages of the poor and the towers of kings. — Horace
+- Words differently arranged have a different meaning, and meanings differently arranged have different effects. — Pascal
+- Perhaps one day it will be pleasing to remember even these things. — Virgil
+- The reading of all good books is like a conversation with the noblest men of past centuries. — Descartes
+- The mind does not require filling like a bottle, but rather, like wood, it only requires kindling. — Plutarch
+- Nothing is miserable unless you think it so. — Boethius
+- Our heart is restless until it rests in you. — Augustine
+- The great vessel takes long to complete. — Lao Tzu
+- The sage does not hoard. The more he helps others, the more he benefits himself. — Lao Tzu
+- A path is made by walking on it. — Zhuangzi
+- If a man keeps cherishing his old knowledge, so as continually to be acquiring new, he may be a teacher of others. — Confucius
+- Is man merely a mistake of God's? Or God merely a mistake of man's? — Nietzsche
+- Benevolence is the distinguishing characteristic of man. — Mencius
+- If you do not climb a high mountain, you will not know the height of the sky. — Xunzi
+- He will win who knows when to fight and when not to fight. — Sun Tzu
+- The superior man, when resting in safety, does not forget that danger may come. — I Ching
+- There is no fire like lust, no grip like hatred, no net like delusion, no river like craving. — The Buddha
+- Walls have ears, shōji have eyes. — Japanese proverb
+- If you meet the Buddha, kill the Buddha. — Linji
+- Originally there is not a single thing. — Huineng
