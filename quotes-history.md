@@ -422,3 +422,45 @@
 - Walls have ears, shōji have eyes. — Japanese proverb
 - If you meet the Buddha, kill the Buddha. — Linji
 - Originally there is not a single thing. — Huineng
+
+## 2026-12-28 (v1.12.0)
+- He suffers more than is necessary, who suffers before it is necessary. — Seneca
+- Leisure without study is death; it is a tomb for the living man. — Seneca
+- Accept it without arrogance, let it go with indifference. — Marcus Aurelius
+- Take care that thou art not made into a Caesar, that thou art not dyed with this dye. — Marcus Aurelius
+- While both are dear, piety requires us to honour truth above our friends. — Aristotle
+- He who is unable to live in society must be either a beast or a god. — Aristotle
+- Men who love wisdom must be inquirers into very many things. — Heraclitus
+- The greatest fruit of self-sufficiency is freedom. — Epicurus
+- The brave man is not only he who overcomes the enemy, but he who overcomes his pleasures. — Democritus
+- Wonders are many, and none is more wonderful than man. — Sophocles
+- Wisdom comes through suffering. — Aeschylus
+- Let the safety of the people be the highest law. — Cicero
+- Nothing is so absurd that some philosopher has not said it. — Cicero
+- No one knows what he can do till he tries. — Publilius Syrus
+- I strive to be brief, and I become obscure. — Horace
+- Life grants nothing to us mortals without hard work. — Horace
+- The cause is hidden; the effect is visible to all. — Ovid
+- Happy is he who has been able to learn the causes of things. — Virgil
+- Honesty is praised and left to shiver. — Juvenal
+- Love, and do what you will. — Augustine
+- The Tao that can be told is not the eternal Tao. — Lao Tzu
+- Retire when the work is done; this is the way of heaven. — Lao Tzu
+- The torch of chaos and doubt — this is what the sage steers by. — Zhuangzi
+- It passes on just like this, not ceasing day or night! — Confucius
+- If a man in the morning hear the right way, he may die in the evening without regret. — Confucius
+- The tendency of man's nature to good is like the tendency of water to flow downwards. — Mencius
+- Man's nature is evil; goodness is the result of conscious activity. — Xunzi
+- Water shapes its course according to the nature of the ground over which it flows. — Sun Tzu
+- Perseverance furthers. — I Ching
+- When you drink water, remember its source. — Chinese proverb
+- You yourselves must strive; the Buddhas only point the way. — The Buddha
+- The man of little learning grows old like a bull; his flesh grows, but his wisdom does not. — The Buddha
+- Time itself is being, and all being is time. — Dōgen
+- Pictures of rice cakes do not fill the stomach. — Japanese proverb
+- The crow that imitates the cormorant drowns. — Japanese proverb
+- Two hands clap and there is a sound. What is the sound of one hand? — Hakuin
+- Let a man lift himself by himself; let him not degrade himself. — Bhagavad Gita
+- Convictions are more dangerous enemies of truth than lies. — Nietzsche
+- The eternal silence of these infinite spaces frightens me. — Pascal
+- A wise man proportions his belief to the evidence. — David Hume
